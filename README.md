@@ -6,6 +6,6 @@ Data & business analytics — SQL, Python and machine learning.
 🌱 Learning: dbt, text embeddings, and better feature engineering
 💬 Open to collaborating on analytics projects
 
-Let's connecy!✨
+Let's connect!✨
 🔗 [LinkedIn](https://www.linkedin.com/in/chamnan-suon-597495a5/)
 📊 [Tableau](https://public.tableau.com/app/profile/chamnan.suon/vizzes)
